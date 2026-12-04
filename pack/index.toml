@@ -2122,11 +2122,11 @@ hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
-hash = "53b57c6a7bc117d6c2bc7a1fa8f1e5cbc963946d10f0de22fa55d2cb0929285e"
+hash = "27176fa380dd070c7b9b0af11150f1a374459b3cf5906ceaec9b4e52a67308c2"
 
 [[files]]
 file = "config/xaero/minimap/server_profiles/default.cfg"
-hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+hash = "37223e40f9aa0dc75dd588dfa16c9a5107bf6b4528bf820d380fbbaf4efa5f8e"
 
 [[files]]
 file = "config/xaero/world-map/client.cfg"
@@ -2138,11 +2138,11 @@ hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
 
 [[files]]
 file = "config/xaero/world-map/profiles/default.cfg"
-hash = "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
+hash = "806d19c48048e893457a08a39d1f9f1d573f8526618fb24b77670e8b2365c9a2"
 
 [[files]]
 file = "config/xaero/world-map/server_profiles/default.cfg"
-hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+hash = "7f704cb7f78a2bacde7aa409273119935254fe53bbb3a83847d4ec69b4da8a86"
 
 [[files]]
 file = "config/xaerohud.txt"
@@ -2634,6 +2634,16 @@ hash = "ab8001c78252d20e9aeea8eff3d034f67e3a437c1504d7a52beeba3d8c6264c5"
 metafile = true
 
 [[files]]
+file = "mods/corpse-gravestone-tombstone-x-curios-accessories.pw.toml"
+hash = "96afeaffcaf9c4122d2b22947cd2395a537cfe935befe3054f0d39065008866d"
+metafile = true
+
+[[files]]
+file = "mods/cosmetic-armor-reworked.pw.toml"
+hash = "b65ee01fec17228645121952de6dec75053b0b4c59a8c8036d6fa7829819f3f9"
+metafile = true
+
+[[files]]
 file = "mods/crafttweaker.pw.toml"
 hash = "cc5e143ba34433046d8f0921761f3ed8b679c809b6eb9a8da377125be3800d4a"
 metafile = true
@@ -2691,6 +2701,11 @@ metafile = true
 [[files]]
 file = "mods/create-broken-bad.pw.toml"
 hash = "f54b76215448307e9cf566fc680073868bef82a92ae3da619e67b599914eae77"
+metafile = true
+
+[[files]]
+file = "mods/create-cobblestone.pw.toml"
+hash = "265c47a67d9e22610bcad5418fcdf0d08fc0f051822d8a744947c97fe451ea53"
 metafile = true
 
 [[files]]
@@ -2996,11 +3011,6 @@ metafile = true
 [[files]]
 file = "mods/gravestone-mod.pw.toml"
 hash = "3b88eab622ca8167b262d2866e86f8d9bba5b671634d6281f0252f95a623e182"
-metafile = true
-
-[[files]]
-file = "mods/gravestone-x-curios-api-compat.pw.toml"
-hash = "fa65ab99b1f0393f4f0bd5d50be51f2da58d504830cd1a7f3122a04f69fe87b6"
 metafile = true
 
 [[files]]
@@ -3501,6 +3511,11 @@ metafile = true
 [[files]]
 file = "mods/voxy.pw.toml"
 hash = "787d874674cc877691b55bc0921d6e95ef98aa35e37ae23906169fc92d08815e"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "e97cb865d7a8c8310905d9140899fa55ea23c3fff2e23a17255ce2c162322ad7"
 metafile = true
 
 [[files]]

@@ -39,6 +39,8 @@ mods/construction-wands-revived.pw.toml
 mods/continuity-neoforged.pw.toml
 mods/controlling.pw.toml
 mods/copycats.pw.toml
+mods/corpse-gravestone-tombstone-x-curios-accessories.pw.toml
+mods/cosmetic-armor-reworked.pw.toml
 mods/crafttweaker.pw.toml
 mods/crash-assistant.pw.toml
 mods/create-aeronautics-climbable-rope.pw.toml
@@ -51,6 +53,7 @@ mods/create-aeronautics.pw.toml
 mods/create-aeroworks.pw.toml
 mods/create-big-cannons.pw.toml
 mods/create-broken-bad.pw.toml
+mods/create-cobblestone.pw.toml
 mods/create-connected.pw.toml
 mods/create-copper-zinc.pw.toml
 mods/create-crafts-additions-and-aeronautics-compat.pw.toml
@@ -110,7 +113,6 @@ mods/geckolib.pw.toml
 mods/geophilic.pw.toml
 mods/gravestone-and-sable-compatibility-patch.pw.toml
 mods/gravestone-mod.pw.toml
-mods/gravestone-x-curios-api-compat.pw.toml
 mods/handson-delight.pw.toml
 mods/idas.pw.toml
 mods/immediatelyfast.pw.toml
@@ -201,6 +203,7 @@ mods/trade-cycling.pw.toml
 mods/txnilib.pw.toml
 mods/vanillabackport.pw.toml
 mods/voxy-server-side.pw.toml
+mods/xaeros-minimap.pw.toml
 mods/xaeros-world-map.pw.toml
 mods/yacl.pw.toml
 mods/yeetus-experimentus.pw.toml

@@ -19,3 +19,5 @@ Cần Python 3 trên `PATH` và Packwiz trên `PATH` hoặc trong `.tools/bin/`.
 | Chỉ bản vá Server `r2` | `./build.ps1 -ServerRevision 2` | `bash ./build.sh --server-revision 2` |
 
 [Quy trình phát hành](docs/release.md) · [Ghi chú về modpack](CONTEXT.md)
+
+[Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) và [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) được phát triển bởi xaero96.

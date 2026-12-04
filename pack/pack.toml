@@ -1,12 +1,12 @@
 name = "MODPACK"
 author = "Quinn"
-version = "0.3.1"
+version = "0.4.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "adbc6aa6464db126d5744c541a2c2509dc2deb5f9c37755a3d5debb07ca9f239"
+hash = "34a6426f5da706b04114621a5e0ae712cc358bb8a45b116bd28d622a02337e41"
 
 [versions]
 minecraft = "1.21.1"
