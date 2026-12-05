@@ -1,0 +1,16 @@
+# Freecam Control 1.0.0: shared rules for Full and Lite clients.
+[freecam]
+enabled = true
+defaultAllowed = true
+deniedWorlds = []
+allowedWorlds = []
+# Only integrates with FTB Chunks; this does not protect Open Parties and Claims claims.
+denyInOtherClaims = true
+claimRadius = 12
+maxDistance = 64
+unlimitedWorlds = []
+noclip = false
+noclipWorlds = []
+# Apply the restrictions to operators too. Spectators always bypass them.
+bypassPermission = 5
+message = "Freecam isn't allowed here ({reason})"

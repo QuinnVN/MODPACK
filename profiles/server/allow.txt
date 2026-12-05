@@ -80,6 +80,7 @@ mods/fast-paintings.pw.toml
 mods/fastsuite.pw.toml
 mods/ferrite-core.pw.toml
 mods/forgified-fabric-api.pw.toml
+mods/freecam-control.pw.toml
 mods/fzzy-config.pw.toml
 mods/geckolib.pw.toml
 mods/geophilic.pw.toml

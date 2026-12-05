@@ -1473,6 +1473,14 @@ file = "config/fml.toml"
 hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
 
 [[files]]
+file = "config/freecam.json5"
+hash = "b53166cade70349a237c01b628f5636d1fbe6b853917a7fa4efba72030a775d8"
+
+[[files]]
+file = "config/freecamcontrol-server.toml"
+hash = "408a4c8e4d9822c1a2014e5a63d95788e63968fdb0cfac8c79b99b2a62fc839d"
+
+[[files]]
 file = "config/frierenvoid-client.toml"
 hash = "0a81f64c412971324b483a2bcc986cc143618f0dda10bd858a7ee2387e719a3f"
 
@@ -2981,6 +2989,16 @@ metafile = true
 [[files]]
 file = "mods/forgified-fabric-api.pw.toml"
 hash = "a26fd3d1e28149c6f62e9fb983e8eb50297206df1afa077480c9af3a1cc8a031"
+metafile = true
+
+[[files]]
+file = "mods/freecam-control.pw.toml"
+hash = "055f08f617f5b1fdb8f691a732329a6cc4f2dfbff2bf8e028a6e15063485c93e"
+metafile = true
+
+[[files]]
+file = "mods/freecam.pw.toml"
+hash = "184c6768f11e0c33c22c104397ad559c5b9337c709d1d05c8e9c93891dcddaee"
 metafile = true
 
 [[files]]

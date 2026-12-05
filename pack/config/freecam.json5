@@ -1,0 +1,23 @@
+{
+  "collision": {
+    "ignoreTransparent": false,
+    "ignoreOpenable": false,
+    "ignoreCustom": false,
+    "whitelist": {
+      "ids": [],
+      "patterns": []
+    },
+    "ignoreAll": false,
+    "alwaysCheck": true
+  },
+  "visual": {
+    "perspective": "FIRST_PERSON",
+    "fullBright": false,
+    "showSubmersion": true
+  },
+  "utility": {
+    "disableOnDamage": true,
+    "freezePlayer": false,
+    "allowInteract": false
+  }
+}

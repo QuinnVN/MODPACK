@@ -107,6 +107,8 @@ mods/fastsuite.pw.toml
 mods/ferrite-core.pw.toml
 mods/flerovium.pw.toml
 mods/forgified-fabric-api.pw.toml
+mods/freecam-control.pw.toml
+mods/freecam.pw.toml
 mods/fusion-connected-textures.pw.toml
 mods/fzzy-config.pw.toml
 mods/geckolib.pw.toml
