@@ -73,6 +73,11 @@ mods/curios.pw.toml
 mods/diegesis-api.pw.toml
 mods/display-delight.pw.toml
 mods/dragons-plus-dyeable-components-compat.pw.toml
+mods/emi-loot-lootjs-fix.pw.toml
+mods/emi-loot.pw.toml
+mods/emi-ores.pw.toml
+mods/emi-structures.pw.toml
+mods/emi.pw.toml
 mods/farmers-cutting-regions-unexplored.pw.toml
 mods/farmers-delight.pw.toml
 mods/farmers-respite-unofficial-port.pw.toml
