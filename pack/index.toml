@@ -2414,7 +2414,7 @@ hash = "680c444788c1341dbbdc44720690d9230442531c8c9f69b11fbbc954c07e0cb7"
 
 [[files]]
 file = "kubejs/server_scripts/enchantment_caps.js"
-hash = "b9ce4d2e5a06ffca08c54947575973167aaafb5a58559fb4db802cc5162106bd"
+hash = "eec3ab1074b1e7d20cb443aabdcb35833245d0de40af154affe8e5174c0ce900"
 
 [[files]]
 file = "kubejs/server_scripts/fluid_compat.js"
