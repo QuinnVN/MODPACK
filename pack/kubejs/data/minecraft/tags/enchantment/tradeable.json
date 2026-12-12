@@ -1,0 +1,8 @@
+{
+  "remove": [
+    "apothic_enchanting:chainsaw",
+    "create_sa:above_the_clouds",
+    "create_sa:chunk_eater"
+  ],
+  "values": []
+}

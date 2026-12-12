@@ -658,7 +658,7 @@ hash = "d718d5d845c62c0b20d62ec81066b1acae96b63fb62dd8124f5c5a28a511505c"
 
 [[files]]
 file = "config/apotheosis/enchantments.cfg"
-hash = "a1fde3c90f218db247d94a04b6015c18cdc9a7ec8c7cc589819f2256e6f66e6e"
+hash = "cdb35eb9eae5d68818e1859b3391f0a3e86078a9a671982db5d677c6544ff41e"
 
 [[files]]
 file = "config/appleskin-client.toml"
@@ -1198,7 +1198,7 @@ hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
 
 [[files]]
 file = "config/create-stuff-additions.toml"
-hash = "e4a3988ff64923d8e08952951186cc6a67a5a04427766f5322c8e0a67077c5e5"
+hash = "4c08a7618fd97db72401e6d8c99c4f0568117ed40c63fff9d2119f0122367b6b"
 
 [[files]]
 file = "config/create_aeronautics_toolgun-client.properties"
@@ -2197,6 +2197,14 @@ file = "kubejs/config/web_server.json"
 hash = "62e7dc15d755bfdb73271fa00bb3223ad04b2cde2fb93f696050e2fe58ad19a8"
 
 [[files]]
+file = "kubejs/data/apothic_enchanting/enchantment/endless_quiver.json"
+hash = "d1197a8cf0bb99c544620594350ee5786827e37682fc869a0511491c1ad7198c"
+
+[[files]]
+file = "kubejs/data/apothic_enchanting/loot_table/boon_netherrack_drops.json"
+hash = "6d2b30fc0b2f1b1c1d4ce5724b3008f48a7e430f45b8c38c558fa029e73f61f9"
+
+[[files]]
 file = "kubejs/data/apothic_enchanting/tags/item/cannot_be_converted_to_xp.json"
 hash = "fd128c382bf1358f7bad44ade49efe4282b14eaecd98750f6cbb7a7105927c74"
 
@@ -2345,8 +2353,24 @@ file = "kubejs/data/minecraft/tags/enchantment/exclusive_set/armor.json"
 hash = "135796640c297c0c235549a35c7ef4d0bfe59972dd50c176e0f0e86eeb45f3cb"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/enchantment/exclusive_set/bow.json"
+hash = "e9d6feebf1ebe024990e0a8cfc6bb74c1d436c5697315bad3eac4e981d5d6e1f"
+
+[[files]]
 file = "kubejs/data/minecraft/tags/enchantment/exclusive_set/damage.json"
 hash = "0b60eb4214af928255c87607280e1976159c3a8363aeb2e0774126ed74f205a8"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/non_treasure.json"
+hash = "86aa6cfe56633d902c8ab99da0aca3ad1f9e284f1405d2c6c0f10892fa838ae3"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/on_random_loot.json"
+hash = "86aa6cfe56633d902c8ab99da0aca3ad1f9e284f1405d2c6c0f10892fa838ae3"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/enchantment/tradeable.json"
+hash = "86aa6cfe56633d902c8ab99da0aca3ad1f9e284f1405d2c6c0f10892fa838ae3"
 
 [[files]]
 file = "kubejs/data/tfmg/recipe/distillation/crude_oil.json"

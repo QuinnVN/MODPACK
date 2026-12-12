@@ -23,7 +23,7 @@
 	enableImpactEnchant = true
 	enableGravityGunEnchant = true
 	enableHellfireEnchant = true
-	enableChunkEaterEnchant = true
+	enableChunkEaterEnchant = false
 
 ["Drone Module"]
 	enableDrillDroneModule = true
