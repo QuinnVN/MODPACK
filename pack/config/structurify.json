@@ -13,7 +13,90 @@
       "enable_flatness_check": true
     }
   ],
-  "structures": [],
-  "structure_sets": [],
+  "structures": [
+    {
+      "name": "betterfortresses:fortress",
+      "exclude_from_overlap_prevention": true,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "cataclysm:burning_arena",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "cataclysm:ruined_citadel",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "cataclysm:soul_black_smith",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "idas:ancient_portal/nether_ancient_portal",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "idas:animal_den/foxhound_den",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "idas:necromancers_spire",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "idas:nether_pump_camp",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "irons_spellbooks:citadel",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "minecraft:bastion_remnant",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "minecraft:end_city",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "minecraft:nether_fossil",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:ruined_portal_nether",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "nullscape:dragon_skeleton",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "nullscape:rift",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    }
+  ],
+  "structure_sets": [
+    {
+      "name": "betterfortresses:fortress",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 30,
+      "separation": 20
+    }
+  ],
   "structure_template_pools": []
 }

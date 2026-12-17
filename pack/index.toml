@@ -1982,7 +1982,7 @@ hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 
 [[files]]
 file = "config/structurify.json"
-hash = "29a7df1fe50d08eb323ff52673ffdf4630bee002a0311e80fa744779eaf509a1"
+hash = "faf60da2bc3f8da7d6346c714564bf1c857c7c870bc6bbc19da02222e7d130b2"
 
 [[files]]
 file = "config/structurify/structurify_backup_2026-11-16_22-41-09.json"
