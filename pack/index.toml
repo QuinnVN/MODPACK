@@ -1650,7 +1650,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/client/default/jei-client.ini"
-hash = "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54"
+hash = "ac79ada512769bcba1740e787333c50742c19c8d1c8d92b583460bbf5e0f63ea"
 
 [[files]]
 file = "config/jei/client/default/jei-colors.ini"
@@ -2179,6 +2179,10 @@ hash = "5859681aa0c47ff2d069ee968f34708d14d02ebcc631d39e21f4a4d6082e1132"
 [[files]]
 file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
+
+[[files]]
+file = "kubejs/client_scripts/emi_irons_spellbooks_fix.js"
+hash = "daf2b7d7917e1cbcd41892117d23bb29f121d758ca507c4f849544143594a19f"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
