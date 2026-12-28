@@ -1858,11 +1858,11 @@ hash = "7558692eff4cc4e15f8ce853d2ee557443d90b32a6680b25b7e1a9ca7ba77346"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "bca1790ed6e8fe020e3d4d62916bf1a8b021d18152cb73afa471b8173b3e578f"
+hash = "c2f01ddb2393cce645e2a943f5d27bb785cab2097c0bff2955a76adfc0b14790"
 
 [[files]]
 file = "config/servercore/optimizations.yml"
-hash = "63ba7034fdf1f45f1b40798d3212f8d838f7c299fbe5795075fbafe1e2265192"
+hash = "90a3da935e89208bedba12ffcd243951e1894fd0ba316d37ce80b853949de4d6"
 
 [[files]]
 file = "config/simulated-client.toml"
