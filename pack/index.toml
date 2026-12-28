@@ -1529,10 +1529,6 @@ file = "config/immediatelyfast.json"
 hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
 
 [[files]]
-file = "config/improved_village_placement.json"
-hash = "7b54261693df859be612657b6caf06829359f1b0555215d19a6513999abbaecd"
-
-[[files]]
 file = "config/incontrol-server.toml"
 hash = "3e6efcad6e8fc9714583efa0771c386698f2f147d16b91319fa334a5ad5703a9"
 
@@ -1982,7 +1978,7 @@ hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 
 [[files]]
 file = "config/structurify.json"
-hash = "faf60da2bc3f8da7d6346c714564bf1c857c7c870bc6bbc19da02222e7d130b2"
+hash = "1aa32693f696fee2febef9b724fc0352ffa5caba542bdf1d6ad6a768a0b8d532"
 
 [[files]]
 file = "config/structurify/structurify_backup_2026-11-16_22-41-09.json"
@@ -2245,6 +2241,38 @@ file = "kubejs/data/c/tags/fluid/plantoil.json"
 hash = "a71175a61eed1f08d9d2fb065a77d84d229f87f4feed912b6ddb1ab9655ea4ec"
 
 [[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/acropolis_biomes.json"
+hash = "8389f9ec9ad7281f83db183ea5cf222362efa21c710f41c0014b11b71e5beaa4"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/burning_arena_biomes.json"
+hash = "75751e4ef98e1d3432ca6bc4d3da8e75e993003ee779516e979c16d0cb7fec8d"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/cursed_pyramid_biomes.json"
+hash = "ccf3acccce0963f348bf96713cb2f2fe39fc98a4cb13456c6291696fae193fc4"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/frosted_prison_biomes.json"
+hash = "3c9049b89c46142beb7cc37158a4c1e79d68b6fef66403b4bc8b02f530a0af63"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/ruined_citadel_biomes.json"
+hash = "2a3e8e6e063ccd17f4da35a51e6c396f9dc5caa9afec05786a6244320f0827bc"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/soul_black_smith_biomes.json"
+hash = "f8653f03d658924f2c117462d38158c04e0cf15c23e981c2cfd258a917a02c7a"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/sunken_city_biomes.json"
+hash = "08d08f65f2d024b26a68073ca867d5f826841faae87294849176cadae94e19ec"
+
+[[files]]
+file = "kubejs/data/cataclysm/worldgen/structure_set/ruined_citadel.json"
+hash = "d56751f6c366345a9e55fc16efeca652b0cb5729cd850135575bc3d73d96a60b"
+
+[[files]]
 file = "kubejs/data/createbb/recipe/phase2/methanol_mixing.json"
 hash = "c88d0498a4307ca2602b22a3d7f74d5fc6d544e59f4bae6243fb33e8facbcafb"
 
@@ -2299,6 +2327,62 @@ hash = "3986eb44d74488b7116afb9aa7815480370ecec349782934007e298d8e801d5a"
 [[files]]
 file = "kubejs/data/idas/loot_table/chests/labyrinth/if_labyrinth_tomb.json"
 hash = "82d458dda59961ccb7688dced4696428b694e61abdfd45a005d2de7e717f7a14"
+
+[[files]]
+file = "kubejs/data/idas/tags/worldgen/biome/collections/idascaves.json"
+hash = "645dbc4b1d3fe1787a52923888bb450475155ce6a840906c39a45ca1de472cd6"
+
+[[files]]
+file = "kubejs/data/idas/tags/worldgen/biome/collections/idasdark_oak_forests.json"
+hash = "22069d80be03862d7941744d8cae804da996ea75d842ba95bb10e5b68ac797d3"
+
+[[files]]
+file = "kubejs/data/idas/tags/worldgen/biome/collections/idasdeserts.json"
+hash = "0d02efcfb76adb4ffa1a2badc71da738729ebbd4b75d6cc30aa3d37e9619850e"
+
+[[files]]
+file = "kubejs/data/idas/tags/worldgen/biome/collections/idasrivers.json"
+hash = "cf0131cec5f4e2d4e4118dd7c9f673ef5d2550f267eae8e5e96b0988b335d4f5"
+
+[[files]]
+file = "kubejs/data/idas/tags/worldgen/biome/collections/idasswamps.json"
+hash = "3bb41cb23419bd847474f9a10e594ec606691dbe95cd0d67041b9b3af32292f6"
+
+[[files]]
+file = "kubejs/data/idas/tags/worldgen/biome/has_structure/sunken_ship_coral_biomes.json"
+hash = "8389f9ec9ad7281f83db183ea5cf222362efa21c710f41c0014b11b71e5beaa4"
+
+[[files]]
+file = "kubejs/data/integrated_stronghold/tags/worldgen/biome/has_structure/integrated_stronghold.json"
+hash = "78751624c296ebc7d87bbf4416f064e6c3314da47e28b4c978f86519352aaaf8"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/collections/caves.json"
+hash = "645dbc4b1d3fe1787a52923888bb450475155ce6a840906c39a45ca1de472cd6"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/collections/dark_oak_forests.json"
+hash = "22069d80be03862d7941744d8cae804da996ea75d842ba95bb10e5b68ac797d3"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/collections/deserts.json"
+hash = "0d02efcfb76adb4ffa1a2badc71da738729ebbd4b75d6cc30aa3d37e9619850e"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/collections/rivers.json"
+hash = "cf0131cec5f4e2d4e4118dd7c9f673ef5d2550f267eae8e5e96b0988b335d4f5"
+
+[[files]]
+file = "kubejs/data/integrated_villages/tags/worldgen/biome/collections/swamps.json"
+hash = "3bb41cb23419bd847474f9a10e594ec606691dbe95cd0d67041b9b3af32292f6"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/tags/worldgen/biome/has_structure/catacombs.json"
+hash = "5afa015c30d2a01527a6785ec20fd3ae4d07d7dbf274877a6386d2ed4a606dc7"
+
+[[files]]
+file = "kubejs/data/irons_spellbooks/tags/worldgen/biome/has_structure/impaled_icebreaker.json"
+hash = "7080e8791ed43b964e897cbed9eecfc45cd5b76380f20dc52e97624bedb3989e"
 
 [[files]]
 file = "kubejs/data/kubejs/loot_table/compat/pending_loot_entry.json"
@@ -3072,11 +3156,6 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "fffb65816c68f0dde1acfd8194a95bf68e0b82a0963c40279ef05fdc9285d616"
-metafile = true
-
-[[files]]
-file = "mods/improved-village-placement.pw.toml"
-hash = "06a614349b6b888c2bec7f5d651a12075ca809f9b34a1206aa600b3e8d4fe647"
 metafile = true
 
 [[files]]

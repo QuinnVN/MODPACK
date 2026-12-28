@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#c:is_plains",
+    "#c:is_desert",
+    "#c:is_swamp",
+    "#c:is_cave",
+    "#c:is_snowy_plains",
+    "#minecraft:is_savanna"
+  ]
+}

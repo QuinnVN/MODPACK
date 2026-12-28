@@ -93,7 +93,6 @@ mods/gravestone-and-sable-compatibility-patch.pw.toml
 mods/gravestone-mod.pw.toml
 mods/handson-delight.pw.toml
 mods/idas.pw.toml
-mods/improved-village-placement.pw.toml
 mods/in-control.pw.toml
 mods/integrated-api.pw.toml
 mods/integrated-catalcysm.pw.toml

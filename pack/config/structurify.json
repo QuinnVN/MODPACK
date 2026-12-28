@@ -1,6 +1,6 @@
 {
   "config_version": "2.0.43",
-  "config_datetime": "2026-11-18_16-53-39",
+  "config_datetime": "2026-12-28_23-35-00",
   "general": {
     "prevent_structure_overlap": true,
     "overlap_padding": 2,
@@ -21,17 +21,63 @@
       "enable_flatness_check": false
     },
     {
+      "name": "cataclysm:acropolis",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "cataclysm:amethyst_nest",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "cataclysm:ancient_factory",
+      "exclude_from_overlap_prevention": true
+    },
+    {
       "name": "cataclysm:burning_arena",
+      "exclude_from_overlap_prevention": true,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "cataclysm:cursed_pyramid",
+      "exclude_from_overlap_prevention": true,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "cataclysm:desert_site",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "cataclysm:frosted_prison",
+      "exclude_from_overlap_prevention": true,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "cataclysm:kobolediator_shrine",
       "override_global_flatness_check": true,
       "enable_flatness_check": false
     },
     {
       "name": "cataclysm:ruined_citadel",
+      "exclude_from_overlap_prevention": true,
       "override_global_flatness_check": true,
       "enable_flatness_check": false
     },
     {
       "name": "cataclysm:soul_black_smith",
+      "exclude_from_overlap_prevention": true,
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "cataclysm:sunken_city",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "idas:abandoned_lighthouse",
       "override_global_flatness_check": true,
       "enable_flatness_check": false
     },
@@ -56,9 +102,50 @@
       "enable_flatness_check": false
     },
     {
+      "name": "idas:nexus",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "idas:windswept_shrine",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "integrated_stronghold:stronghold",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "integrated_villages:airship_village",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "integrated_villages:pirate_village",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "irons_spellbooks:ancient_battleground",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
       "name": "irons_spellbooks:citadel",
       "override_global_flatness_check": true,
       "enable_flatness_check": false
+    },
+    {
+      "name": "irons_spellbooks:impaled_icebreaker",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "irons_spellbooks:mountain_tower",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "minecraft:ancient_city",
+      "exclude_from_overlap_prevention": true
     },
     {
       "name": "minecraft:bastion_remnant",
@@ -71,11 +158,49 @@
       "enable_flatness_check": false
     },
     {
+      "name": "minecraft:mineshaft",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:mineshaft_mesa",
+      "exclude_from_overlap_prevention": true
+    },
+    {
       "name": "minecraft:nether_fossil",
       "exclude_from_overlap_prevention": true
     },
     {
+      "name": "minecraft:ocean_monument",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:ocean_ruin_cold",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:ocean_ruin_warm",
+      "exclude_from_overlap_prevention": true
+    },
+    {
       "name": "minecraft:ruined_portal_nether",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "minecraft:shipwreck",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "minecraft:trial_chambers",
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "morestructures:brokenhotairballoon",
+      "override_global_flatness_check": true,
+      "enable_flatness_check": false
+    },
+    {
+      "name": "morestructures:hotairballoon",
       "override_global_flatness_check": true,
       "enable_flatness_check": false
     },
@@ -96,6 +221,90 @@
       "override_global_spacing_and_separation_modifier": true,
       "spacing": 30,
       "separation": 20
+    },
+    {
+      "name": "cataclysm:acropolis",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 80,
+      "separation": 50
+    },
+    {
+      "name": "cataclysm:ancient_factory",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 112,
+      "separation": 70
+    },
+    {
+      "name": "cataclysm:burning_arena",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 80,
+      "separation": 50
+    },
+    {
+      "name": "cataclysm:cursed_pyramid",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 80,
+      "separation": 50
+    },
+    {
+      "name": "cataclysm:frosted_prison",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 80,
+      "separation": 50
+    },
+    {
+      "name": "cataclysm:ruined_citadel",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 50,
+      "separation": 25
+    },
+    {
+      "name": "cataclysm:soul_black_smith",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 60,
+      "separation": 50
+    },
+    {
+      "name": "cataclysm:sunken_city",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 100,
+      "separation": 70
+    },
+    {
+      "name": "integrated_stronghold:stronghold",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 85,
+      "separation": 50
+    },
+    {
+      "name": "irons_spellbooks:citadel",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 100,
+      "separation": 80
+    },
+    {
+      "name": "irons_spellbooks:evoker_fort",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 85,
+      "separation": 50
+    },
+    {
+      "name": "irons_spellbooks:ice_spider_den",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 85,
+      "separation": 50
+    },
+    {
+      "name": "irons_spellbooks:impaled_icebreaker",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 75,
+      "separation": 50
+    },
+    {
+      "name": "irons_spellbooks:pyromancer_tower",
+      "override_global_spacing_and_separation_modifier": true,
+      "spacing": 85,
+      "separation": 50
     }
   ],
   "structure_template_pools": []
