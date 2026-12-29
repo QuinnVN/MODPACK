@@ -166,11 +166,11 @@
       "exclude_from_overlap_prevention": true
     },
     {
-      "name": "minecraft:nether_fossil",
+      "name": "minecraft:monument",
       "exclude_from_overlap_prevention": true
     },
     {
-      "name": "minecraft:ocean_monument",
+      "name": "minecraft:nether_fossil",
       "exclude_from_overlap_prevention": true
     },
     {

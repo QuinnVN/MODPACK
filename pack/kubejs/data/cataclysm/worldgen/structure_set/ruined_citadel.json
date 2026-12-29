@@ -12,7 +12,7 @@
     "separation": 25,
     "exclusion_zone": {
       "chunk_count": 10,
-      "other_set": "minecraft:end_city"
+      "other_set": "minecraft:end_cities"
     }
   }
 }

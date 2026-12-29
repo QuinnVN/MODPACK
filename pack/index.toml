@@ -1978,7 +1978,7 @@ hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
 
 [[files]]
 file = "config/structurify.json"
-hash = "1aa32693f696fee2febef9b724fc0352ffa5caba542bdf1d6ad6a768a0b8d532"
+hash = "78d577ff3b32a6435ff7b3cf71d2eb106bcbc42c55001f72f79db0255cb04960"
 
 [[files]]
 file = "config/structurify/structurify_backup_2026-11-16_22-41-09.json"
@@ -2270,7 +2270,7 @@ hash = "08d08f65f2d024b26a68073ca867d5f826841faae87294849176cadae94e19ec"
 
 [[files]]
 file = "kubejs/data/cataclysm/worldgen/structure_set/ruined_citadel.json"
-hash = "d56751f6c366345a9e55fc16efeca652b0cb5729cd850135575bc3d73d96a60b"
+hash = "edbee4f53462e543cbf436d01aa6308139a03b21c798885df64297b9ba0dca6c"
 
 [[files]]
 file = "kubejs/data/createbb/recipe/phase2/methanol_mixing.json"
