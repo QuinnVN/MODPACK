@@ -2046,19 +2046,15 @@ hash = "a7a8f1d8bb8c87e6eee42ae6f87dc63506be52db2bdc772044b8fe04bd2aeb80"
 
 [[files]]
 file = "config/voxy-client.toml"
-hash = "cfebfd2106c6f42a72c9092d27ec7814f4e3740985060599194af5195f145a4c"
+hash = "08397c922fa570fcab8df0082b41a3831191b8b9811961c6174c3e26d4b0f700"
 
 [[files]]
 file = "config/voxy-config.json"
-hash = "b45662e4f25233bfa345325ae551000e6a393205d394a8c8bae949ac2d429828"
+hash = "4aa0cf7251c906902ad5ff4a92af28c61abf94a3fbae030e6f6cad27ad843be8"
 
 [[files]]
 file = "config/voxy-server.toml"
-hash = "230200f8274a5bf225a3da0a3c9cebb5cb8a5d583bd145a0b65e7e004554357f"
-
-[[files]]
-file = "config/voxyfog-common.toml"
-hash = "c9cf1cb1bf5d690ec90109d24fc00c9d7427d2c34e025da756e5f0a9af84f78a"
+hash = "d32240be99a6b2f558dd097f68aae39a671a7325998bd5b803ae71d975d4df9f"
 
 [[files]]
 file = "config/voxyseedgen.json"
@@ -3624,18 +3620,8 @@ hash = "10e5cd49824efd2660048a60306074717d2c7bbe10f87bbe271906e313b39b94"
 metafile = true
 
 [[files]]
-file = "mods/voxy-fog-addon-neoforge.pw.toml"
-hash = "f328f15414272d23811d3671fbb83d4e7d81c02528e663b989d67d9f8c37dac6"
-metafile = true
-
-[[files]]
 file = "mods/voxy-server-side.pw.toml"
 hash = "77f2df38cfa9128c6866dd7e10adebae2ce5a3c360de07cec07e52a01b6aff28"
-metafile = true
-
-[[files]]
-file = "mods/voxy.pw.toml"
-hash = "787d874674cc877691b55bc0921d6e95ef98aa35e37ae23906169fc92d08815e"
 metafile = true
 
 [[files]]

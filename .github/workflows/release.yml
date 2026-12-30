@@ -32,8 +32,22 @@ jobs:
         id: build
         shell: bash
         run: |
-          version=$(python3 -c 'import tomllib; print(tomllib.load(open("pack/pack.toml", "rb"))["version"])')
-          echo "version=$version" >> "$GITHUB_OUTPUT"
+          eval "$(python3 - <<'PY'
+          import shlex, tomllib
+          with open("pack/pack.toml", "rb") as f:
+              data = tomllib.load(f)
+          version = data["version"]
+          versions = data["versions"]
+          print(f"version={shlex.quote(version)}")
+          print(f"mc_version={shlex.quote(versions['minecraft'])}")
+          print(f"neoforge_version={shlex.quote(versions['neoforge'])}")
+          PY
+          )"
+          {
+            echo "version=$version"
+            echo "mc_version=$mc_version"
+            echo "neoforge_version=$neoforge_version"
+          } >> "$GITHUB_OUTPUT"
 
           export PATH="$RUNNER_TEMP:$PATH"
           if [[ "$GITHUB_REF_NAME" == "v$version" ]]; then
@@ -52,33 +66,102 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ steps.build.outputs.version }}
+          MC_VERSION: ${{ steps.build.outputs.mc_version }}
+          NEOFORGE_VERSION: ${{ steps.build.outputs.neoforge_version }}
           REVISION: ${{ steps.build.outputs.revision }}
         run: |
-          release_flags=(--draft --verify-tag --generate-notes)
+          release_flags=(--draft --verify-tag)
           if [[ "$VERSION" == *-* ]]; then
             release_flags+=(--prerelease)
           fi
 
-          releases="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases"
+          repo_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
+          releases="$repo_url/releases"
           notes="$RUNNER_TEMP/release-notes.md"
+          published_tags=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
+            --jq '.[] | select(.draft | not) | .tag_name')
+
           if [[ -n "$REVISION" ]]; then
             base_tag="v$VERSION"
             if [[ "$(gh release view "$base_tag" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" != false ]]; then
               printf 'Publish %s before publishing a server revision.\n' "$base_tag" >&2
               exit 1
             fi
+            prefix="server-$base_tag-r"
+            prev_tag=$(printf '%s\n' "$published_tags" |
+              awk -v prefix="$prefix" -v current="$GITHUB_REF_NAME" \
+                'index($0, prefix) == 1 && $0 != current && substr($0, length(prefix) + 1) ~ /^([2-9]|[1-9][0-9]+)$/' |
+              sort -V | tail -n 1)
+            prev_tag="${prev_tag:-$base_tag}"
+
             title="MODPACK Server $VERSION-r$REVISION"
             assets=("dist/MODPACK-Server-$VERSION-r$REVISION.mrpack")
-            release_flags+=(--latest=false --notes-start-tag "$base_tag")
-            printf -- '- **Dựng hoặc cập nhật máy chủ** — Tải file Server trong Assets.\n- **Client tương thích** — [MODPACK %s](%s/tag/%s), cả Lite lẫn Full. Người chơi dùng tiếp bản đã cài.\n' \
-              "$VERSION" "$releases" "$base_tag" > "$notes"
+            release_flags+=(--latest=false)
+            footer_meta="Minecraft $MC_VERSION · NeoForge $NEOFORGE_VERSION · [So sánh thay đổi]($repo_url/compare/$prev_tag...$GITHUB_REF_NAME)"
+
+            cat > "$notes" <<EOF
+          - **Dựng hoặc cập nhật máy chủ** — Tải \`MODPACK-Server-$VERSION-r$REVISION.mrpack\`.
+          - **Client tương thích** — [MODPACK $VERSION]($releases/tag/$base_tag), cả Lite lẫn Full. Người chơi dùng tiếp bản đã cài.
+
+          ## Thay đổi
+
+          - **<Chủ đề>** — <Tóm tắt ngắn gọn tác động trong game / trên máy chủ.>
+
+          ## Lưu ý
+
+          - <Lưu ý cho quản trị máy chủ hoặc world đang chạy. Xóa mục này nếu không có.>
+
+          <details>
+          <summary>Chi tiết kỹ thuật</summary>
+
+          - <File config/script, thông số kỹ thuật hoặc mod phía server. Xóa khối này nếu không có.>
+
+          </details>
+
+          ---
+
+          $footer_meta
+
+          [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) và [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) được phát triển bởi xaero96.
+          EOF
           else
+            prev_tag=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
+              --jq '.[] | select((.draft | not) and (.prerelease | not)) | .tag_name' |
+              awk -v current="$GITHUB_REF_NAME" '/^v[0-9]/ && $0 != current { print; exit }')
+
             title="MODPACK $VERSION"
             assets=("dist/MODPACK-Client-$VERSION.mrpack" "dist/MODPACK-Server-$VERSION-r1.mrpack")
-            cat > "$notes" <<'EOF'
-          - **Chơi game** — Tải file Client trong Assets, import vào Prism rồi chọn mod và shader tùy chọn.
-          - **Dựng máy chủ** — Tải file Server trong Assets.
+            footer_meta="Minecraft $MC_VERSION · NeoForge $NEOFORGE_VERSION"
+            if [[ -n "$prev_tag" ]]; then
+              footer_meta="$footer_meta · [So sánh thay đổi]($repo_url/compare/$prev_tag...$GITHUB_REF_NAME)"
+            fi
+
+            cat > "$notes" <<EOF
+          - **Chơi game** — Tải \`MODPACK-Client-$VERSION.mrpack\`, import vào Prism rồi chọn mod và shader tùy chọn. Bỏ chọn mod tùy chọn để chơi Lite.
+          - **Dựng máy chủ** — Tải \`MODPACK-Server-$VERSION-r1.mrpack\`.
+          - **Cập nhật** — Cần cập nhật cả Client và Server lên $VERSION (<nêu ngắn lý do, hoặc sửa lại nếu chỉ cần cập nhật Client>).
           <!-- latest-server-release -->
+
+          ## Thay đổi
+
+          - **<Chủ đề>** — <Tóm tắt ngắn gọn tác động trong game, dễ hiểu với người chơi.>
+
+          ## Lưu ý
+
+          - <Lưu ý cho người chơi hoặc world đang chạy. Xóa mục này nếu không có.>
+
+          <details>
+          <summary>Chi tiết kỹ thuật</summary>
+
+          - <ID kỹ thuật, file config/datapack/script nếu cần. Xóa khối này nếu không có.>
+
+          </details>
+
+          ---
+
+          $footer_meta
+
+          [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) và [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) được phát triển bởi xaero96.
           EOF
           fi
 
@@ -117,10 +200,10 @@ jobs:
           from pathlib import Path
 
           notes = Path(sys.argv[1])
-          text = notes.read_text(encoding="utf-8")
+          text = notes.read_text(encoding="utf-8").replace("\r\n", "\n")
           marker = "<!-- latest-server-release -->"
           line = f"- **Bản vá server mới nhất** — [MODPACK Server {sys.argv[2]}]({sys.argv[3]}) {marker}"
-          text, replaced = re.subn(r"^.*" + re.escape(marker) + r"$", lambda _: line, text, count=1, flags=re.M)
+          text, replaced = re.subn(r"^.*" + re.escape(marker) + r"[ \t]*$", lambda _: line, text, count=1, flags=re.M)
           if not replaced:
               text = f"{text.rstrip()}\n\n{line}\n"
           notes.write_text(text, encoding="utf-8")
